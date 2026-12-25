@@ -6,11 +6,11 @@
   "main": "index.js",
   "scripts": {
     "lint": "tsc",
-    "build": "node init && esbuild src/index.ts --bundle --platform=node --format=esm --outfile=dist/index.js",
-    "dev": "node init && run-p dev:*",
-    "dev:tsc": "node init && tsc --watch --preserveWatchOutput",
-    "dev:node": "node init && node --watch dist/index.js",
-    "dev:esbuild": "node init && pnpm run build --watch"
+    "build": "node initiate && esbuild src/index.ts --bundle --platform=node --format=esm --outfile=dist/index.js",
+    "dev": "node initiate && run-p dev:*",
+    "dev:tsc": "node initiate && tsc --watch --preserveWatchOutput",
+    "dev:node": "node initiate && node --watch dist/index.js",
+    "dev:esbuild": "node initiate && pnpm run build --watch"
   },
   "keywords": [],
   "author": "Matt Pocock",
